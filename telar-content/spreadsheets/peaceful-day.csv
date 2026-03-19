@@ -1,0 +1,9 @@
+step,object,x,y,zoom,page,question,answer,layer1_button,layer1_content,layer2_button,layer2_content
+1,all-pets-bed,0.5140088588015511,0.5653524910171365,1.0050000000000001,,What do we see in this image?,"Our rescue dogs and cats share a bed and a beam of sunshine.
+
+In order from the left, we have Potato (7), Pooka (5), Duffy (12), Allister (16). ",What do we notice?,peaceful-day-what-do-we.md,,
+2,all-pets,0.5165420894671972,0.4900069991669258,0.9363673189674804,,What's the order of things?,"Allister doesn't care to be that close to the others, preferring a bit of distance. 
+
+",Learn more,peaceful-day-what-about-the.md,,
+3,brewery-dogs,0.5196737421383647,0.40643955805892573,1.5,,Who are the friends?,"Quite naturally, our dogs get along together. ",,,,
+4,judgey-cats,0.5,0.5,1.5,,And the cats?,The cats are quite close. Pooka forced her way into Allister's heart.,,,,
